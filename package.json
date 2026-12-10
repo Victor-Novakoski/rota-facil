@@ -21,7 +21,7 @@
   "homepage": "https://github.com/Victor-Novakoski/rota-facil#readme",
   "dependencies": {
     "@fontsource/atkinson-hyperlegible": "^5.3.0",
-    "@fontsource/barlow-condensed": "^5.3.0",
+    "@fontsource/barlow-condensed": "^5.3.1",
     "jspdf": "^4.2.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
